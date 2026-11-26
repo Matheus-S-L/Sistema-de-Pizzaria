@@ -1,0 +1,16 @@
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.AssemblyInfoInputs.cache
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.AssemblyInfo.cs
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.csproj.CoreCompileInputs.cache
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\bin\Debug\net10.0\Sistema-Pizzaria.exe
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\bin\Debug\net10.0\Sistema-Pizzaria.deps.json
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\bin\Debug\net10.0\Sistema-Pizzaria.runtimeconfig.json
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\bin\Debug\net10.0\Sistema-Pizzaria.runtimeconfig.dev.json
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\bin\Debug\net10.0\Sistema-Pizzaria.dll
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\bin\Debug\net10.0\Sistema-Pizzaria.pdb
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.dll
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\refint\Sistema-Pizzaria.dll
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.pdb
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-Pizzaria.genruntimeconfig.cache
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\ref\Sistema-Pizzaria.dll
+C:\Users\Suporte01\source\repos\Sistema-Pizzaria\Sistema-Pizzaria\obj\Debug\net10.0\Sistema-.7E4266EF.Up2Date
